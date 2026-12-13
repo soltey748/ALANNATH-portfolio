@@ -1,0 +1,3790 @@
+.alan-nath-portfolio-glass-figma,
+.alan-nath-portfolio-glass-figma * {
+  box-sizing: border-box;
+}
+.alan-nath-portfolio-glass-figma {
+  height: 5594px;
+  position: relative;
+  overflow: hidden;
+}
+.black-background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: visible;
+}
+.spotlights {
+  width: 111.81%;
+  height: 103.01%;
+  position: absolute;
+  right: -8.96%;
+  left: -2.85%;
+  bottom: -3.01%;
+  top: 0%;
+  overflow: visible;
+}
+.spotlight-top {
+  width: 105.49%;
+  height: 101.08%;
+  position: absolute;
+  right: -5.14%;
+  left: -0.35%;
+  bottom: -0.8%;
+  top: -0.29%;
+  overflow: visible;
+}
+.hero {
+  position: absolute;
+  inset: 0;
+}
+.doodle-blob {
+  width: 24.07%;
+  height: 5.41%;
+  position: absolute;
+  right: 84.11%;
+  left: -8.18%;
+  bottom: 94.66%;
+  top: -0.07%;
+  overflow: visible;
+}
+.doodle-blob-3 {
+  width: 10.24%;
+  height: 5.7%;
+  position: absolute;
+  right: -0.41%;
+  left: 90.17%;
+  bottom: 88.88%;
+  top: 5.42%;
+  overflow: visible;
+}
+.portfolio-title {
+  width: 1127px;
+  height: 279px;
+  position: static;
+}
+.portfolio {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 232.75px;
+  font-weight: 700;
+  position: absolute;
+  right: 10.97%;
+  left: 10.76%;
+  width: 78.26%;
+  bottom: 94.1%;
+  top: 0.91%;
+  height: 4.99%;
+}
+.hero-text {
+  width: 496.08px;
+  height: 473.57px;
+  position: static;
+}
+.group {
+  width: 159px;
+  height: 61px;
+  position: static;
+}
+.hey-i-m {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "NothingYouCouldDo-Regular", sans-serif;
+  font-size: 46px;
+  font-weight: 400;
+  position: absolute;
+  right: 80.76%;
+  left: 8.19%;
+  width: 11.04%;
+  bottom: 92.39%;
+  top: 6.52%;
+  height: 1.09%;
+  transform-origin: 0 0;
+  transform: rotate(-5deg) scale(1, 1);
+}
+.name {
+  width: 480px;
+  height: 304px;
+  position: static;
+}
+.alan {
+  color: #fffbea;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 122px;
+  font-weight: 400;
+  position: absolute;
+  right: 68.61%;
+  left: 8.19%;
+  width: 23.19%;
+  bottom: 89.51%;
+  top: 7.23%;
+  height: 3.25%;
+}
+.nath-p {
+  color: #fffbea;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 122px;
+  font-weight: 400;
+  position: absolute;
+  right: 58.47%;
+  left: 8.19%;
+  width: 33.33%;
+  bottom: 87.33%;
+  top: 9.42%;
+  height: 3.25%;
+}
+.doodle-underline {
+  width: 29.72%;
+  height: 0.28%;
+  position: absolute;
+  right: 61.6%;
+  left: 8.68%;
+  bottom: 87.53%;
+  top: 12.19%;
+  overflow: visible;
+}
+.graphic-designer {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 18.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 81.81%;
+  left: 8.19%;
+  width: 10%;
+  bottom: 86.91%;
+  top: 12.68%;
+  height: 0.41%;
+}
+.vector {
+  width: 0.49%;
+  height: 0.13%;
+  position: absolute;
+  right: 80.25%;
+  left: 19.27%;
+  bottom: 87.03%;
+  top: 12.84%;
+  overflow: visible;
+}
+.visual-creator {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 18.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 70.94%;
+  left: 20.87%;
+  width: 8.19%;
+  bottom: 86.91%;
+  top: 12.68%;
+  height: 0.41%;
+}
+.vector2 {
+  width: 0.49%;
+  height: 0.13%;
+  position: absolute;
+  right: 69.37%;
+  left: 30.14%;
+  bottom: 87.03%;
+  top: 12.84%;
+  overflow: visible;
+}
+.student-freelancer {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 18.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 57.36%;
+  left: 31.74%;
+  width: 10.9%;
+  bottom: 86.91%;
+  top: 12.68%;
+  height: 0.41%;
+}
+.button-projects {
+  width: 191.94px;
+  height: 58.34px;
+  position: static;
+}
+.vector3 {
+  width: 13.33%;
+  height: 1.04%;
+  position: absolute;
+  right: 78.48%;
+  left: 8.19%;
+  bottom: 85.26%;
+  top: 13.7%;
+  overflow: visible;
+}
+.vector4 {
+  width: 13.19%;
+  height: 1.01%;
+  position: absolute;
+  right: 78.55%;
+  left: 8.26%;
+  bottom: 85.28%;
+  top: 13.72%;
+  overflow: visible;
+}
+.icon {
+  width: 0.69%;
+  height: 0.21%;
+  position: absolute;
+  right: 88.75%;
+  left: 10.56%;
+  bottom: 85.67%;
+  top: 14.11%;
+  overflow: visible;
+}
+.view-projects {
+  color: #17161c;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  right: 80.56%;
+  left: 12.08%;
+  width: 7.36%;
+  bottom: 85.61%;
+  top: 14.02%;
+  height: 0.38%;
+}
+.glass-button-contact {
+  width: 176.14px;
+  height: 58.34px;
+  position: static;
+}
+.vector5 {
+  width: 12.23%;
+  height: 1.04%;
+  position: absolute;
+  right: 65.13%;
+  left: 22.63%;
+  bottom: 85.26%;
+  top: 13.7%;
+  overflow: visible;
+}
+.vector6 {
+  width: 12.09%;
+  height: 1.01%;
+  position: absolute;
+  right: 65.2%;
+  left: 22.7%;
+  bottom: 85.28%;
+  top: 13.72%;
+  overflow: visible;
+}
+.contact-me {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  right: 68.96%;
+  left: 24.72%;
+  width: 6.32%;
+  bottom: 85.61%;
+  top: 14.02%;
+  height: 0.38%;
+}
+.icon-2 {
+  width: 0.56%;
+  height: 0.14%;
+  position: absolute;
+  right: 67.49%;
+  left: 31.95%;
+  bottom: 85.71%;
+  top: 14.15%;
+  overflow: visible;
+}
+.folder-scene {
+  width: 1243.59px;
+  height: 756px;
+  position: static;
+}
+.hero-spotlight {
+  width: 52.89%;
+  height: 13.51%;
+  position: absolute;
+  right: -0.25%;
+  left: 47.36%;
+  bottom: 82.32%;
+  top: 4.17%;
+  overflow: visible;
+}
+.vector7 {
+  width: 11.67%;
+  height: 0.87%;
+  position: absolute;
+  right: 30.76%;
+  left: 57.57%;
+  bottom: 89%;
+  top: 10.14%;
+  overflow: visible;
+}
+.vector8 {
+  width: 33.89%;
+  height: 4.63%;
+  position: absolute;
+  right: 9.65%;
+  left: 56.46%;
+  bottom: 84.45%;
+  top: 10.92%;
+  overflow: visible;
+}
+.vector9 {
+  width: 31.46%;
+  height: 0.88%;
+  position: absolute;
+  right: 10.83%;
+  left: 57.71%;
+  bottom: 87.92%;
+  top: 11.21%;
+  overflow: visible;
+}
+.me-2-1 {
+  width: 28.19%;
+  height: 542px;
+  position: absolute;
+  right: 12.57%;
+  left: 59.24%;
+  top: 290px;
+  object-fit: cover;
+  aspect-ratio: 406/542;
+}
+.glass-folder-front {
+  width: 188px;
+  height: 75.27px;
+  position: static;
+}
+.group2 {
+  width: 188px;
+  height: 75.27px;
+  position: static;
+}
+.design-with {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 33.599998474121094px;
+  font-weight: 700;
+  position: absolute;
+  right: 73.06%;
+  left: 13.89%;
+  width: 13.06%;
+  bottom: 83.8%;
+  top: 15.48%;
+  height: 0.72%;
+}
+.purpose {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 33.599998474121094px;
+  font-weight: 700;
+  position: absolute;
+  right: 74.87%;
+  left: 15.83%;
+  width: 9.31%;
+  bottom: 83.17%;
+  top: 16.11%;
+  height: 0.72%;
+}
+.glass-speech-bubble {
+  width: 215px;
+  height: 148.11px;
+  position: static;
+}
+.vector10 {
+  width: 12.83%;
+  height: 2.45%;
+  position: absolute;
+  right: 34.94%;
+  left: 52.22%;
+  bottom: 91.79%;
+  top: 5.77%;
+  overflow: visible;
+}
+.vector11 {
+  width: 2.15%;
+  height: 0.52%;
+  position: absolute;
+  right: 32.41%;
+  left: 65.44%;
+  bottom: 92.58%;
+  top: 6.9%;
+  overflow: visible;
+}
+.vector12 {
+  width: 0.97%;
+  height: 0.25%;
+  position: absolute;
+  right: 30.99%;
+  left: 68.03%;
+  bottom: 92.54%;
+  top: 7.21%;
+  overflow: visible;
+}
+.vector13 {
+  width: 12.76%;
+  height: 2.43%;
+  position: absolute;
+  right: 34.97%;
+  left: 52.26%;
+  bottom: 91.8%;
+  top: 5.77%;
+  overflow: visible;
+}
+.vector14 {
+  width: 2.15%;
+  height: 0.52%;
+  position: absolute;
+  right: 32.41%;
+  left: 65.44%;
+  bottom: 92.58%;
+  top: 6.9%;
+  overflow: visible;
+}
+.vector15 {
+  width: 0.97%;
+  height: 0.25%;
+  position: absolute;
+  right: 30.99%;
+  left: 68.03%;
+  bottom: 92.54%;
+  top: 7.21%;
+  overflow: visible;
+}
+.group3 {
+  width: 163px;
+  height: 62.57px;
+  position: static;
+}
+.got-an-idea {
+  color: #fffbea;
+  text-align: left;
+  font-family: "NothingYouCouldDo-Regular", sans-serif;
+  font-size: 24.639999389648438px;
+  font-weight: 400;
+  position: absolute;
+  right: 35.51%;
+  left: 53.94%;
+  width: 10.56%;
+  bottom: 93.11%;
+  top: 6.3%;
+  height: 0.59%;
+  transform-origin: 0 0;
+  transform: rotate(-14.157deg) scale(1, 1);
+}
+.let-s-design-it {
+  color: #fffbea;
+  text-align: left;
+  font-family: "NothingYouCouldDo-Regular", sans-serif;
+  font-size: 24.639999389648438px;
+  font-weight: 400;
+  position: absolute;
+  right: 34.59%;
+  left: 54.09%;
+  width: 11.32%;
+  bottom: 92.57%;
+  top: 6.84%;
+  height: 0.59%;
+  transform-origin: 0 0;
+  transform: rotate(-14.157deg) scale(1, 1);
+}
+.rectangle-1 {
+  background: linear-gradient(
+    90.59deg,
+    rgba(42, 122, 166, 0.73) 10.227272659540176%,
+    rgba(37, 78, 101, 0.73) 100%
+  );
+  border-radius: 20px;
+  width: 37.5%;
+  height: 3.86%;
+  position: absolute;
+  right: 7.92%;
+  left: 54.58%;
+  bottom: 83.71%;
+  top: 12.42%;
+}
+.group4 {
+  width: 196px;
+  height: 86.3px;
+  position: static;
+}
+.glass-edition-card {
+  width: 196px;
+  height: 86.3px;
+  position: static;
+}
+.vector16 {
+  width: 13.61%;
+  height: 1.54%;
+  position: absolute;
+  right: 37.85%;
+  left: 48.54%;
+  bottom: 84.87%;
+  top: 13.58%;
+  overflow: visible;
+}
+.vector17 {
+  width: 13.54%;
+  height: 1.52%;
+  position: absolute;
+  right: 37.88%;
+  left: 48.58%;
+  bottom: 84.88%;
+  top: 13.59%;
+  overflow: visible;
+}
+._2026-edition {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 19.040000915527344px;
+  font-weight: 400;
+  position: absolute;
+  right: 42.44%;
+  left: 50.13%;
+  width: 7.43%;
+  bottom: 85.68%;
+  top: 13.89%;
+  height: 0.43%;
+  transform-origin: 0 0;
+  transform: rotate(-7deg) scale(1, 1);
+}
+.vector18 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 48.85%;
+  left: 50.46%;
+  bottom: 85.24%;
+  top: 14.58%;
+  overflow: visible;
+}
+.vector19 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 47.75%;
+  left: 51.56%;
+  bottom: 85.28%;
+  top: 14.54%;
+  overflow: visible;
+}
+.vector20 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 46.64%;
+  left: 52.66%;
+  bottom: 85.31%;
+  top: 14.51%;
+  overflow: visible;
+}
+._1 {
+  width: 263.19px;
+  height: 137.73px;
+  position: static;
+}
+.glass-checklist-card {
+  width: 263.19px;
+  height: 137.73px;
+  position: static;
+}
+.vector21 {
+  width: 18.28%;
+  height: 2.46%;
+  position: absolute;
+  right: 1.38%;
+  left: 80.35%;
+  bottom: 82.97%;
+  top: 14.57%;
+  overflow: visible;
+}
+.vector22 {
+  width: 18.21%;
+  height: 2.44%;
+  position: absolute;
+  right: 1.41%;
+  left: 80.38%;
+  bottom: 82.98%;
+  top: 14.58%;
+  overflow: visible;
+}
+.icon-3 {
+  width: 0.93%;
+  height: 0.2%;
+  position: absolute;
+  right: 17.28%;
+  left: 81.79%;
+  bottom: 84.67%;
+  top: 15.12%;
+  overflow: visible;
+}
+.poster-design {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.920000076293945px;
+  font-weight: 400;
+  position: absolute;
+  right: 8.57%;
+  left: 83.72%;
+  width: 7.71%;
+  bottom: 84.53%;
+  top: 15.06%;
+  height: 0.41%;
+  transform-origin: 0 0;
+  transform: rotate(5deg) scale(1, 1);
+}
+.icon-4 {
+  width: 0.93%;
+  height: 0.2%;
+  position: absolute;
+  right: 17.49%;
+  left: 81.59%;
+  bottom: 84.07%;
+  top: 15.73%;
+  overflow: visible;
+}
+.photo-manipulation {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.920000076293945px;
+  font-weight: 400;
+  position: absolute;
+  right: 5.72%;
+  left: 83.52%;
+  width: 10.76%;
+  bottom: 83.93%;
+  top: 15.66%;
+  height: 0.41%;
+  transform-origin: 0 0;
+  transform: rotate(5deg) scale(1, 1);
+}
+.icon-5 {
+  width: 0.93%;
+  height: 0.2%;
+  position: absolute;
+  right: 17.69%;
+  left: 81.38%;
+  bottom: 83.46%;
+  top: 16.34%;
+  overflow: visible;
+}
+.social-media-creatives {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.920000076293945px;
+  font-weight: 400;
+  position: absolute;
+  right: 4.12%;
+  left: 83.31%;
+  width: 12.57%;
+  bottom: 83.32%;
+  top: 16.27%;
+  height: 0.41%;
+  transform-origin: 0 0;
+  transform: rotate(5deg) scale(1, 1);
+}
+.doodle-d-star {
+  width: 4.63%;
+  height: 1.19%;
+  position: absolute;
+  right: 11.87%;
+  left: 83.5%;
+  bottom: 91.42%;
+  top: 7.39%;
+  overflow: visible;
+}
+.doodle-d-crown {
+  width: 4.01%;
+  height: 0.68%;
+  position: absolute;
+  right: 14.95%;
+  left: 81.04%;
+  bottom: 94.18%;
+  top: 5.15%;
+  overflow: visible;
+}
+.doodle-d-bolt {
+  width: 2.62%;
+  height: 1.35%;
+  position: absolute;
+  right: 9.01%;
+  left: 88.37%;
+  bottom: 89.34%;
+  top: 9.31%;
+  overflow: visible;
+}
+.vector23 {
+  width: 3.79%;
+  height: 0.98%;
+  position: absolute;
+  right: 34.66%;
+  left: 61.55%;
+  bottom: 90.44%;
+  top: 8.59%;
+  overflow: visible;
+}
+.about {
+  position: absolute;
+  inset: 0;
+}
+.about-tabs {
+  width: 604.86px;
+  height: 54.56px;
+  position: static;
+}
+.glass-tab {
+  width: 213.94px;
+  height: 54.56px;
+  position: static;
+}
+.vector24 {
+  width: 14.86%;
+  height: 0.98%;
+  position: absolute;
+  right: 75.14%;
+  left: 10%;
+  bottom: 81.76%;
+  top: 17.26%;
+  overflow: visible;
+}
+.introduction {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 700;
+  position: absolute;
+  right: 80.49%;
+  left: 11.6%;
+  width: 7.92%;
+  bottom: 82.12%;
+  top: 17.56%;
+  height: 0.32%;
+}
+.icon-6 {
+  width: 1.94%;
+  height: 0.14%;
+  position: absolute;
+  right: 76.88%;
+  left: 21.18%;
+  bottom: 82.17%;
+  top: 17.69%;
+  overflow: visible;
+}
+.glass-tab-2 {
+  width: 177.61px;
+  height: 48.56px;
+  position: static;
+}
+.vector25 {
+  width: 12.33%;
+  height: 0.87%;
+  position: absolute;
+  right: 62.39%;
+  left: 25.27%;
+  bottom: 81.76%;
+  top: 17.37%;
+  overflow: visible;
+}
+.my-skills {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 700;
+  position: absolute;
+  right: 67.71%;
+  left: 26.87%;
+  width: 5.42%;
+  bottom: 82.06%;
+  top: 17.61%;
+  height: 0.32%;
+}
+.icon-7 {
+  width: 1.94%;
+  height: 0.14%;
+  position: absolute;
+  right: 64.13%;
+  left: 33.93%;
+  bottom: 82.12%;
+  top: 17.74%;
+  overflow: visible;
+}
+.glass-tab-3 {
+  width: 201.31px;
+  height: 48.56px;
+  position: static;
+}
+.vector26 {
+  width: 13.98%;
+  height: 0.87%;
+  position: absolute;
+  right: 48%;
+  left: 38.02%;
+  bottom: 81.76%;
+  top: 17.37%;
+  overflow: visible;
+}
+.my-services {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 700;
+  position: absolute;
+  right: 53.3%;
+  left: 39.62%;
+  width: 7.08%;
+  bottom: 82.06%;
+  top: 17.61%;
+  height: 0.32%;
+}
+.icon-8 {
+  width: 1.94%;
+  height: 0.14%;
+  position: absolute;
+  right: 49.73%;
+  left: 48.32%;
+  bottom: 82.12%;
+  top: 17.74%;
+  overflow: visible;
+}
+.glass-folder-body {
+  width: 1200px;
+  height: 495.42px;
+  position: static;
+}
+.vector27 {
+  width: 83.33%;
+  height: 8.86%;
+  position: absolute;
+  right: 8.33%;
+  left: 8.33%;
+  bottom: 72.91%;
+  top: 18.24%;
+  overflow: visible;
+}
+.vector28 {
+  width: 83.26%;
+  height: 8.84%;
+  position: absolute;
+  right: 8.37%;
+  left: 8.37%;
+  bottom: 72.92%;
+  top: 18.24%;
+  overflow: visible;
+}
+.my-photo-frame {
+  width: 25.81%;
+  height: 6.17%;
+  position: absolute;
+  right: 61.9%;
+  left: 12.29%;
+  bottom: 74.25%;
+  top: 19.58%;
+  overflow: visible;
+}
+.about-text {
+  width: 666px;
+  height: 410px;
+  position: static;
+}
+.vector29 {
+  width: 17.71%;
+  height: 1.2%;
+  position: absolute;
+  right: 39.17%;
+  left: 43.13%;
+  bottom: 79.82%;
+  top: 18.98%;
+  overflow: visible;
+}
+.vector30 {
+  width: 17.64%;
+  height: 1.16%;
+  position: absolute;
+  right: 39.24%;
+  left: 43.13%;
+  bottom: 79.84%;
+  top: 19%;
+  overflow: visible;
+}
+.hi-i-m-alan {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Myfont-Regular", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  position: absolute;
+  right: 42.64%;
+  left: 45%;
+  width: 12.36%;
+  bottom: 79.98%;
+  top: 19.24%;
+  height: 0.79%;
+}
+.i-m-alan-nath-p-a-engineering-student-and-freelance-graphic-designer-with-a-passion-for-creating-impactful-visual-content-i-specialize-in-designing-modern-clean-and-eye-catching-graphics-that-combine-creativity-with-purpose-my-goal-is-to-deliver-professional-designs-that-communicate-ideas-effectively-while-following-current-design-trends-i-enjoy-learning-new-techniques-and-continuously-improving-my-skills-through-personal-projects-college-events-and-freelance-work {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  right: 10.63%;
+  left: 43.19%;
+  width: 46.18%;
+  bottom: 73.69%;
+  top: 22.02%;
+  height: 4.29%;
+}
+.about-me {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 80px;
+  font-weight: 700;
+  position: absolute;
+  right: 32.71%;
+  left: 43.19%;
+  width: 24.1%;
+  bottom: 78.12%;
+  top: 20.16%;
+  height: 1.72%;
+}
+.me-2-2 {
+  width: 20%;
+  height: 384px;
+  position: absolute;
+  right: 65.35%;
+  left: 14.65%;
+  top: 1041px;
+  box-shadow: -4px -1px 48px 0px rgba(0, 0, 0, 0.51);
+  object-fit: cover;
+  aspect-ratio: 288/384;
+}
+.projects {
+  position: absolute;
+  inset: 0;
+}
+.featured-projects {
+  color: #fffbea;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 57.599998474121094px;
+  font-weight: 400;
+  position: absolute;
+  right: 46.25%;
+  left: 8.33%;
+  width: 45.42%;
+  bottom: 69.58%;
+  top: 28.89%;
+  height: 1.54%;
+}
+.icon-9 {
+  width: 5.42%;
+  height: 0.33%;
+  position: absolute;
+  right: 39.44%;
+  left: 55.14%;
+  bottom: 70.32%;
+  top: 29.35%;
+  overflow: visible;
+}
+.glass-project-ferrari-f-40 {
+  width: 1200px;
+  height: 592px;
+  position: static;
+}
+.vector31 {
+  width: 83.33%;
+  height: 10.58%;
+  position: absolute;
+  right: 8.33%;
+  left: 8.33%;
+  bottom: 58.73%;
+  top: 30.69%;
+  overflow: visible;
+}
+.vector32 {
+  width: 83.26%;
+  height: 10.56%;
+  position: absolute;
+  right: 8.37%;
+  left: 8.37%;
+  bottom: 58.73%;
+  top: 30.7%;
+  overflow: visible;
+}
+.vector33 {
+  width: 6.43%;
+  height: 0.58%;
+  position: absolute;
+  right: 82.38%;
+  left: 11.18%;
+  bottom: 67.83%;
+  top: 31.59%;
+  overflow: visible;
+}
+.spotlight {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 14.399999618530273px;
+  font-weight: 700;
+  position: absolute;
+  right: 83.47%;
+  left: 12.29%;
+  width: 4.24%;
+  bottom: 67.97%;
+  top: 31.71%;
+  height: 0.32%;
+}
+.group5 {
+  width: 394px;
+  height: 130px;
+  position: static;
+}
+.friends-selfie {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  right: 61.46%;
+  left: 11.18%;
+  width: 27.36%;
+  bottom: 66.37%;
+  top: 32.25%;
+  height: 1.38%;
+}
+.poster {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 51.20000076293945px;
+  font-weight: 700;
+  position: absolute;
+  right: 77.85%;
+  left: 11.18%;
+  width: 10.97%;
+  bottom: 65.43%;
+  top: 33.48%;
+  height: 1.09%;
+}
+.vector34 {
+  width: 47.46%;
+  height: 8.97%;
+  position: absolute;
+  right: 11.46%;
+  left: 41.08%;
+  bottom: 59.53%;
+  top: 31.5%;
+  overflow: visible;
+}
+.vector35 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 57.05%;
+  left: 42.26%;
+  bottom: 68.06%;
+  top: 31.76%;
+  overflow: visible;
+}
+.vector36 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 55.94%;
+  left: 43.37%;
+  bottom: 68.06%;
+  top: 31.76%;
+  overflow: visible;
+}
+.vector37 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 54.82%;
+  left: 44.48%;
+  bottom: 68.06%;
+  top: 31.76%;
+  overflow: visible;
+}
+.glass-project-silver-jubilee {
+  width: 283.5px;
+  height: 577.09px;
+  position: static;
+}
+.vector38 {
+  width: 19.69%;
+  height: 10.32%;
+  position: absolute;
+  right: 71.98%;
+  left: 8.33%;
+  bottom: 47.94%;
+  top: 41.74%;
+  overflow: visible;
+}
+.vector39 {
+  width: 19.62%;
+  height: 10.3%;
+  position: absolute;
+  right: 72.01%;
+  left: 8.37%;
+  bottom: 47.95%;
+  top: 41.75%;
+  overflow: visible;
+}
+.vector40 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 89.79%;
+  left: 9.51%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector41 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 88.68%;
+  left: 10.63%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector42 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 87.57%;
+  left: 11.74%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.advertisement-artwork {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 20.799999237060547px;
+  font-weight: 700;
+  position: absolute;
+  right: 74.24%;
+  left: 9.51%;
+  width: 16.25%;
+  bottom: 49.86%;
+  top: 49.7%;
+  height: 0.45%;
+}
+.group6 {
+  width: 232px;
+  height: 46px;
+  position: static;
+}
+.designed-promotional-posters-with-a-creative-approch {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 74.24%;
+  left: 9.65%;
+  width: 16.11%;
+  bottom: 48.91%;
+  top: 50.27%;
+  height: 0.82%;
+}
+.event-design {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 13.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 84.79%;
+  left: 9.65%;
+  width: 5.56%;
+  bottom: 48.3%;
+  top: 51.4%;
+  height: 0.3%;
+}
+.icon-10 {
+  width: 0.49%;
+  height: 0.13%;
+  position: absolute;
+  right: 73.54%;
+  left: 25.97%;
+  bottom: 48.37%;
+  top: 51.5%;
+  overflow: visible;
+}
+.glass-project-tech-fest {
+  width: 283.5px;
+  height: 577.09px;
+  position: static;
+}
+.vector43 {
+  width: 19.69%;
+  height: 10.32%;
+  position: absolute;
+  right: 50.76%;
+  left: 29.55%;
+  bottom: 47.94%;
+  top: 41.74%;
+  overflow: visible;
+}
+.vector44 {
+  width: 19.62%;
+  height: 10.3%;
+  position: absolute;
+  right: 50.8%;
+  left: 29.58%;
+  bottom: 47.95%;
+  top: 41.75%;
+  overflow: visible;
+}
+.vector45 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 68.58%;
+  left: 30.73%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector46 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 67.47%;
+  left: 31.84%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector47 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 66.35%;
+  left: 32.95%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.photo-pj-tech-fest {
+  width: 146px;
+  height: 48px;
+  position: static;
+}
+.photo-pj {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  right: 55.52%;
+  left: 34.34%;
+  width: 10.14%;
+  bottom: 54.22%;
+  top: 44.92%;
+  height: 0.86%;
+}
+.pic-in-pic {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 20.799999237060547px;
+  font-weight: 700;
+  position: absolute;
+  right: 56.6%;
+  left: 30.9%;
+  width: 12.5%;
+  bottom: 50.54%;
+  top: 49.02%;
+  height: 0.45%;
+}
+.group7 {
+  width: 225px;
+  height: 62px;
+  position: static;
+}
+.designed-poster-where-a-photo-inside-another-photo-photo-manupulation-creative-idea {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 53.47%;
+  left: 30.9%;
+  width: 15.63%;
+  bottom: 49.2%;
+  top: 49.7%;
+  height: 1.11%;
+}
+.posters-and-brochures {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 13.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 59.48%;
+  left: 30.87%;
+  width: 9.65%;
+  bottom: 48.3%;
+  top: 51.4%;
+  height: 0.3%;
+}
+.icon-11 {
+  width: 0.49%;
+  height: 0.13%;
+  position: absolute;
+  right: 52.33%;
+  left: 47.19%;
+  bottom: 48.37%;
+  top: 51.5%;
+  overflow: visible;
+}
+.glass-project-social-media {
+  width: 283.5px;
+  height: 577.09px;
+  position: static;
+}
+.vector48 {
+  width: 19.69%;
+  height: 10.32%;
+  position: absolute;
+  right: 29.55%;
+  left: 50.76%;
+  bottom: 47.94%;
+  top: 41.74%;
+  overflow: visible;
+}
+.vector49 {
+  width: 19.62%;
+  height: 10.3%;
+  position: absolute;
+  right: 29.58%;
+  left: 50.8%;
+  bottom: 47.95%;
+  top: 41.75%;
+  overflow: visible;
+}
+.vector50 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 47.36%;
+  left: 51.94%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector51 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 46.25%;
+  left: 53.06%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector52 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 45.14%;
+  left: 54.17%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.social-media-designs {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 20.799999237060547px;
+  font-weight: 700;
+  position: absolute;
+  right: 33.13%;
+  left: 52.01%;
+  width: 14.86%;
+  bottom: 51.11%;
+  top: 48.44%;
+  height: 0.45%;
+}
+.group8 {
+  width: 236px;
+  height: 66.13px;
+  position: static;
+}
+.created-engaging-promotional {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 33.47%;
+  left: 52.01%;
+  width: 14.51%;
+  bottom: 50.59%;
+  top: 49.07%;
+  height: 0.34%;
+}
+.posts-and-event-graphics-for-digital {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 31.6%;
+  left: 52.01%;
+  width: 16.39%;
+  bottom: 50.17%;
+  top: 49.49%;
+  height: 0.34%;
+}
+.platforms {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 43.06%;
+  left: 52.01%;
+  width: 4.93%;
+  bottom: 49.75%;
+  top: 49.91%;
+  height: 0.34%;
+}
+.digital-posts {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 13.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 42.43%;
+  left: 52.08%;
+  width: 5.49%;
+  bottom: 48.3%;
+  top: 51.4%;
+  height: 0.3%;
+}
+.icon-12 {
+  width: 0.49%;
+  height: 0.13%;
+  position: absolute;
+  right: 31.11%;
+  left: 68.4%;
+  bottom: 48.37%;
+  top: 51.5%;
+  overflow: visible;
+}
+.glass-project-practice {
+  width: 286px;
+  height: 577px;
+  position: static;
+}
+.vector53 {
+  width: 19.86%;
+  height: 10.31%;
+  position: absolute;
+  right: 8.13%;
+  left: 72.01%;
+  bottom: 47.94%;
+  top: 41.74%;
+  overflow: visible;
+}
+.vector54 {
+  width: 19.86%;
+  height: 10.3%;
+  position: absolute;
+  right: 8.13%;
+  left: 72.01%;
+  bottom: 47.96%;
+  top: 41.74%;
+  overflow: visible;
+}
+.vector55 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 26.15%;
+  left: 73.16%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector56 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 25.03%;
+  left: 74.27%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.vector57 {
+  width: 0.69%;
+  height: 0.18%;
+  position: absolute;
+  right: 23.92%;
+  left: 75.38%;
+  bottom: 57.81%;
+  top: 42.01%;
+  overflow: visible;
+}
+.photo-pj-practice {
+  width: 146px;
+  height: 48px;
+  position: static;
+}
+.photo-pj2 {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  right: 13.09%;
+  left: 76.77%;
+  width: 10.14%;
+  bottom: 54.22%;
+  top: 44.92%;
+  height: 0.86%;
+}
+.group9 {
+  width: 173px;
+  height: 49.95px;
+  position: static;
+}
+.creative-practice {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 20.799999237060547px;
+  font-weight: 700;
+  position: absolute;
+  right: 14.69%;
+  left: 73.3%;
+  width: 12.01%;
+  bottom: 51.16%;
+  top: 48.39%;
+  height: 0.45%;
+}
+.projects2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 20.799999237060547px;
+  font-weight: 700;
+  position: absolute;
+  right: 20.87%;
+  left: 73.3%;
+  width: 5.83%;
+  bottom: 50.72%;
+  top: 48.84%;
+  height: 0.45%;
+}
+.group10 {
+  width: 262px;
+  height: 89.68px;
+  position: static;
+}
+.developed-modern-concept-posters {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 9.76%;
+  left: 73.3%;
+  width: 16.94%;
+  bottom: 50.19%;
+  top: 49.47%;
+  height: 0.34%;
+}
+.typography-designs-and-game-concept {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 8.51%;
+  left: 73.3%;
+  width: 18.19%;
+  bottom: 49.77%;
+  top: 49.89%;
+  height: 0.34%;
+}
+.experimental-visual-compositions-to {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 10.1%;
+  left: 73.3%;
+  width: 16.6%;
+  bottom: 49.35%;
+  top: 50.31%;
+  height: 0.34%;
+}
+.improve-design-skills {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 16.91%;
+  left: 73.3%;
+  width: 9.79%;
+  bottom: 48.92%;
+  top: 50.74%;
+  height: 0.34%;
+}
+.concept-work {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 13.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 20.66%;
+  left: 73.3%;
+  width: 6.04%;
+  bottom: 48.3%;
+  top: 51.4%;
+  height: 0.3%;
+}
+.icon-13 {
+  width: 0.49%;
+  height: 0.13%;
+  position: absolute;
+  right: 9.9%;
+  left: 89.62%;
+  bottom: 48.37%;
+  top: 51.5%;
+  overflow: visible;
+}
+.skills {
+  position: absolute;
+  inset: 0;
+}
+.skills2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 57.599998474121094px;
+  font-weight: 400;
+  position: absolute;
+  right: 77.29%;
+  left: 8.33%;
+  width: 14.37%;
+  bottom: 44.61%;
+  top: 53.85%;
+  height: 1.54%;
+}
+.icon-14 {
+  width: 5.42%;
+  height: 0.26%;
+  position: absolute;
+  right: 70.42%;
+  left: 24.16%;
+  bottom: 45.41%;
+  top: 54.32%;
+  overflow: visible;
+}
+.glass-panel {
+  width: 1200px;
+  height: 381.02px;
+  position: static;
+}
+.vector58 {
+  width: 83.33%;
+  height: 6.81%;
+  position: absolute;
+  right: 8.33%;
+  left: 8.33%;
+  bottom: 37.53%;
+  top: 55.65%;
+  overflow: visible;
+}
+.vector59 {
+  width: 83.26%;
+  height: 6.79%;
+  position: absolute;
+  right: 8.37%;
+  left: 8.37%;
+  bottom: 37.54%;
+  top: 55.66%;
+  overflow: visible;
+}
+.software {
+  width: 983.5px;
+  height: 20px;
+  position: static;
+}
+.adobe-photoshop {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 76.74%;
+  left: 14.65%;
+  width: 8.61%;
+  bottom: 41.53%;
+  top: 58.11%;
+  height: 0.36%;
+}
+.adobe-illustrator {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 61.46%;
+  left: 30.41%;
+  width: 8.13%;
+  bottom: 41.53%;
+  top: 58.11%;
+  height: 0.36%;
+}
+.figma {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 48.4%;
+  left: 48.47%;
+  width: 3.13%;
+  bottom: 41.53%;
+  top: 58.11%;
+  height: 0.36%;
+}
+.adobe-lightroom {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 30.23%;
+  left: 61.29%;
+  width: 8.47%;
+  bottom: 41.53%;
+  top: 58.11%;
+  height: 0.36%;
+}
+.cap-cut {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 17.05%;
+  left: 79.2%;
+  width: 3.75%;
+  bottom: 41.53%;
+  top: 58.11%;
+  height: 0.36%;
+}
+.skill-chips {
+  width: 1102px;
+  height: 135.63px;
+  position: static;
+}
+.vector60 {
+  width: 76.53%;
+  height: 0%;
+  position: absolute;
+  right: 11.74%;
+  left: 11.74%;
+  bottom: 40.83%;
+  top: 59.17%;
+  overflow: visible;
+}
+.vector61 {
+  width: 12.31%;
+  height: 0.79%;
+  position: absolute;
+  right: 72.11%;
+  left: 15.58%;
+  bottom: 39.42%;
+  top: 59.79%;
+  overflow: visible;
+}
+.vector62 {
+  width: 12.24%;
+  height: 0.77%;
+  position: absolute;
+  right: 72.14%;
+  left: 15.62%;
+  bottom: 39.43%;
+  top: 59.8%;
+  overflow: visible;
+}
+.photo-manipulation2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 73.51%;
+  left: 17.04%;
+  width: 9.44%;
+  bottom: 39.63%;
+  top: 60.01%;
+  height: 0.36%;
+}
+.vector63 {
+  width: 11.54%;
+  height: 0.79%;
+  position: absolute;
+  right: 59.73%;
+  left: 28.73%;
+  bottom: 39.42%;
+  top: 59.79%;
+  overflow: visible;
+}
+.vector64 {
+  width: 11.47%;
+  height: 0.77%;
+  position: absolute;
+  right: 59.77%;
+  left: 28.76%;
+  bottom: 39.43%;
+  top: 59.8%;
+  overflow: visible;
+}
+.visual-storytelling {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 61.13%;
+  left: 30.19%;
+  width: 8.68%;
+  bottom: 39.63%;
+  top: 60.01%;
+  height: 0.36%;
+}
+.vector65 {
+  width: 8.74%;
+  height: 0.79%;
+  position: absolute;
+  right: 50.16%;
+  left: 41.1%;
+  bottom: 39.42%;
+  top: 59.79%;
+  overflow: visible;
+}
+.vector66 {
+  width: 8.67%;
+  height: 0.77%;
+  position: absolute;
+  right: 50.2%;
+  left: 41.14%;
+  bottom: 39.43%;
+  top: 59.8%;
+  overflow: visible;
+}
+.typography {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 51.61%;
+  left: 42.56%;
+  width: 5.83%;
+  bottom: 39.63%;
+  top: 60.01%;
+  height: 0.36%;
+}
+.vector67 {
+  width: 13.04%;
+  height: 0.79%;
+  position: absolute;
+  right: 36.29%;
+  left: 50.67%;
+  bottom: 39.42%;
+  top: 59.79%;
+  overflow: visible;
+}
+.vector68 {
+  width: 12.97%;
+  height: 0.77%;
+  position: absolute;
+  right: 36.32%;
+  left: 50.71%;
+  bottom: 39.43%;
+  top: 59.8%;
+  overflow: visible;
+}
+.brand-identity-basics {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 37.73%;
+  left: 52.13%;
+  width: 10.14%;
+  bottom: 39.63%;
+  top: 60.01%;
+  height: 0.36%;
+}
+.vector69 {
+  width: 9.79%;
+  height: 0.79%;
+  position: absolute;
+  right: 25.67%;
+  left: 64.54%;
+  bottom: 39.42%;
+  top: 59.79%;
+  overflow: visible;
+}
+.vector70 {
+  width: 9.72%;
+  height: 0.77%;
+  position: absolute;
+  right: 25.7%;
+  left: 64.58%;
+  bottom: 39.43%;
+  top: 59.8%;
+  overflow: visible;
+}
+.layout-design {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 27.12%;
+  left: 66%;
+  width: 6.88%;
+  bottom: 39.63%;
+  top: 60.01%;
+  height: 0.36%;
+}
+.vector71 {
+  width: 9.25%;
+  height: 0.79%;
+  position: absolute;
+  right: 15.58%;
+  left: 75.17%;
+  bottom: 39.42%;
+  top: 59.79%;
+  overflow: visible;
+}
+.vector72 {
+  width: 9.18%;
+  height: 0.77%;
+  position: absolute;
+  right: 15.62%;
+  left: 75.2%;
+  bottom: 39.43%;
+  top: 59.8%;
+  overflow: visible;
+}
+.color-theory {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 16.99%;
+  left: 76.62%;
+  width: 6.39%;
+  bottom: 39.63%;
+  top: 60.01%;
+  height: 0.36%;
+}
+.vector73 {
+  width: 9.01%;
+  height: 0.79%;
+  position: absolute;
+  right: 57.88%;
+  left: 33.11%;
+  bottom: 38.41%;
+  top: 60.8%;
+  overflow: visible;
+}
+.vector74 {
+  width: 8.94%;
+  height: 0.77%;
+  position: absolute;
+  right: 57.92%;
+  left: 33.14%;
+  bottom: 38.42%;
+  top: 60.81%;
+  overflow: visible;
+}
+.composition {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 59.32%;
+  left: 34.56%;
+  width: 6.11%;
+  bottom: 38.62%;
+  top: 61.02%;
+  height: 0.36%;
+}
+.vector75 {
+  width: 11.38%;
+  height: 0.79%;
+  position: absolute;
+  right: 45.67%;
+  left: 42.95%;
+  bottom: 38.41%;
+  top: 60.8%;
+  overflow: visible;
+}
+.vector76 {
+  width: 11.31%;
+  height: 0.77%;
+  position: absolute;
+  right: 45.7%;
+  left: 42.98%;
+  bottom: 38.42%;
+  top: 60.81%;
+  overflow: visible;
+}
+.creative-thinking {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 47.12%;
+  left: 44.41%;
+  width: 8.47%;
+  bottom: 38.62%;
+  top: 61.02%;
+  height: 0.36%;
+}
+.vector77 {
+  width: 11.73%;
+  height: 0.79%;
+  position: absolute;
+  right: 33.11%;
+  left: 55.17%;
+  bottom: 38.41%;
+  top: 60.8%;
+  overflow: visible;
+}
+.vector78 {
+  width: 11.66%;
+  height: 0.77%;
+  position: absolute;
+  right: 33.14%;
+  left: 55.2%;
+  bottom: 38.42%;
+  top: 60.81%;
+  overflow: visible;
+}
+.attention-to-detail {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.680000305175781px;
+  font-weight: 400;
+  position: absolute;
+  right: 34.56%;
+  left: 56.62%;
+  width: 8.82%;
+  bottom: 38.62%;
+  top: 61.02%;
+  height: 0.36%;
+}
+.services {
+  position: absolute;
+  inset: 0;
+}
+.glass-tab-4 {
+  width: 201.31px;
+  height: 54.56px;
+  position: static;
+}
+.vector79 {
+  width: 13.98%;
+  height: 0.98%;
+  position: absolute;
+  right: 76.02%;
+  left: 10%;
+  bottom: 34.27%;
+  top: 64.75%;
+  overflow: visible;
+}
+.vector80 {
+  width: 13.98%;
+  height: 0%;
+  position: absolute;
+  right: 76.02%;
+  left: 10%;
+  bottom: 35.24%;
+  top: 64.76%;
+  overflow: visible;
+}
+.my-services2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 700;
+  position: absolute;
+  right: 81.32%;
+  left: 11.6%;
+  width: 7.08%;
+  bottom: 34.62%;
+  top: 65.05%;
+  height: 0.32%;
+}
+.icon-20 {
+  width: 1.94%;
+  height: 0.14%;
+  position: absolute;
+  right: 77.76%;
+  left: 20.3%;
+  bottom: 34.68%;
+  top: 65.18%;
+  overflow: visible;
+}
+.glass-tab-5 {
+  width: 174.02px;
+  height: 48.56px;
+  position: static;
+}
+.vector81 {
+  width: 12.08%;
+  height: 0.87%;
+  position: absolute;
+  right: 63.52%;
+  left: 24.4%;
+  bottom: 34.27%;
+  top: 64.86%;
+  overflow: visible;
+}
+.vector82 {
+  width: 12.08%;
+  height: 0%;
+  position: absolute;
+  right: 63.52%;
+  left: 24.4%;
+  bottom: 35.13%;
+  top: 64.87%;
+  overflow: visible;
+}
+.my-work {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 700;
+  position: absolute;
+  right: 68.87%;
+  left: 25.99%;
+  width: 5.14%;
+  bottom: 34.57%;
+  top: 65.11%;
+  height: 0.32%;
+}
+.icon-21 {
+  width: 1.94%;
+  height: 0.14%;
+  position: absolute;
+  right: 65.25%;
+  left: 32.8%;
+  bottom: 34.62%;
+  top: 65.23%;
+  overflow: visible;
+}
+.glass-folder-body-2 {
+  width: 1200px;
+  height: 597.16px;
+  position: static;
+}
+.vector83 {
+  width: 83.33%;
+  height: 10.68%;
+  position: absolute;
+  right: 8.33%;
+  left: 8.33%;
+  bottom: 23.6%;
+  top: 65.73%;
+  overflow: visible;
+}
+.vector84 {
+  width: 83.26%;
+  height: 10.66%;
+  position: absolute;
+  right: 8.37%;
+  left: 8.37%;
+  bottom: 23.6%;
+  top: 65.74%;
+  overflow: visible;
+}
+.what-i-design {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 67.19999694824219px;
+  font-weight: 700;
+  position: absolute;
+  right: 36.59%;
+  left: 34.53%;
+  width: 28.89%;
+  bottom: 32.02%;
+  top: 66.53%;
+  height: 1.45%;
+}
+.service-poster {
+  width: 128px;
+  height: 159.4px;
+  position: static;
+}
+.vector85 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 70.35%;
+  left: 20.76%;
+  bottom: 29.12%;
+  top: 68.59%;
+  overflow: visible;
+}
+.vector86 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 70.38%;
+  left: 20.8%;
+  bottom: 29.13%;
+  top: 68.6%;
+  overflow: visible;
+}
+.icon-22 {
+  width: 2.19%;
+  height: 0.76%;
+  position: absolute;
+  right: 73.7%;
+  left: 24.11%;
+  bottom: 29.88%;
+  top: 69.35%;
+  overflow: visible;
+}
+.poster-design2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 70.67%;
+  left: 21.06%;
+  width: 8.26%;
+  bottom: 28.56%;
+  top: 71.07%;
+  height: 0.38%;
+}
+.service-brochure {
+  width: 143px;
+  height: 159.4px;
+  position: static;
+}
+.vector87 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 53.82%;
+  left: 37.29%;
+  bottom: 29.12%;
+  top: 68.59%;
+  overflow: visible;
+}
+.vector88 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 53.85%;
+  left: 37.33%;
+  bottom: 29.13%;
+  top: 68.6%;
+  overflow: visible;
+}
+.icon-23 {
+  width: 2.97%;
+  height: 0.58%;
+  position: absolute;
+  right: 56.78%;
+  left: 40.25%;
+  bottom: 29.96%;
+  top: 69.46%;
+  overflow: visible;
+}
+.brochure-design {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 53.3%;
+  left: 36.77%;
+  width: 9.93%;
+  bottom: 28.56%;
+  top: 71.07%;
+  height: 0.38%;
+}
+.service-social {
+  width: 195px;
+  height: 159.4px;
+  position: static;
+}
+.vector89 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 37.29%;
+  left: 53.82%;
+  bottom: 29.12%;
+  top: 68.59%;
+  overflow: visible;
+}
+.vector90 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 37.33%;
+  left: 53.85%;
+  bottom: 29.13%;
+  top: 68.6%;
+  overflow: visible;
+}
+.icon-24 {
+  width: 2.81%;
+  height: 0.66%;
+  position: absolute;
+  right: 40.33%;
+  left: 56.86%;
+  bottom: 29.9%;
+  top: 69.44%;
+  overflow: visible;
+}
+.social-media-creatives2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 34.97%;
+  left: 51.49%;
+  width: 13.54%;
+  bottom: 28.56%;
+  top: 71.07%;
+  height: 0.38%;
+}
+.service-thumbnail {
+  width: 154px;
+  height: 159.4px;
+  position: static;
+}
+.vector91 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 20.76%;
+  left: 70.35%;
+  bottom: 29.12%;
+  top: 68.59%;
+  overflow: visible;
+}
+.vector92 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 20.8%;
+  left: 70.38%;
+  bottom: 29.13%;
+  top: 68.6%;
+  overflow: visible;
+}
+.icon-25 {
+  width: 2.97%;
+  height: 0.56%;
+  position: absolute;
+  right: 23.72%;
+  left: 73.31%;
+  bottom: 29.98%;
+  top: 69.46%;
+  overflow: visible;
+}
+.thumbnail-design {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 19.86%;
+  left: 69.45%;
+  width: 10.69%;
+  bottom: 28.56%;
+  top: 71.07%;
+  height: 0.38%;
+}
+.service-manipulation {
+  width: 168px;
+  height: 159.4px;
+  position: static;
+}
+.vector93 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 62.08%;
+  left: 29.03%;
+  bottom: 25.62%;
+  top: 72.1%;
+  overflow: visible;
+}
+.vector94 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 62.12%;
+  left: 29.06%;
+  bottom: 25.62%;
+  top: 72.11%;
+  overflow: visible;
+}
+.icon-26 {
+  width: 2.66%;
+  height: 0.7%;
+  position: absolute;
+  right: 65.12%;
+  left: 32.22%;
+  bottom: 26.44%;
+  top: 72.86%;
+  overflow: visible;
+}
+.photo-manipulation3 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 60.71%;
+  left: 27.62%;
+  width: 11.67%;
+  bottom: 25.05%;
+  top: 74.57%;
+  height: 0.38%;
+}
+.service-typography {
+  width: 161px;
+  height: 181.38px;
+  position: static;
+}
+.vector95 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 45.56%;
+  left: 45.56%;
+  bottom: 25.62%;
+  top: 72.1%;
+  overflow: visible;
+}
+.vector96 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 45.59%;
+  left: 45.59%;
+  bottom: 25.62%;
+  top: 72.11%;
+  overflow: visible;
+}
+.icon-27 {
+  width: 2.97%;
+  height: 0.56%;
+  position: absolute;
+  right: 48.52%;
+  left: 48.52%;
+  bottom: 26.48%;
+  top: 72.96%;
+  overflow: visible;
+}
+.group11 {
+  width: 161px;
+  height: 42.98px;
+  position: static;
+}
+.typography-text {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 44.41%;
+  left: 44.41%;
+  width: 11.18%;
+  bottom: 25.05%;
+  top: 74.57%;
+  height: 0.38%;
+}
+.editing {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 47.86%;
+  left: 47.9%;
+  width: 4.24%;
+  bottom: 24.66%;
+  top: 74.96%;
+  height: 0.38%;
+}
+.service-logo {
+  width: 128px;
+  height: 181.58px;
+  position: static;
+}
+.vector97 {
+  width: 8.89%;
+  height: 2.29%;
+  position: absolute;
+  right: 29.03%;
+  left: 62.08%;
+  bottom: 25.62%;
+  top: 72.1%;
+  overflow: visible;
+}
+.vector98 {
+  width: 8.82%;
+  height: 2.27%;
+  position: absolute;
+  right: 29.06%;
+  left: 62.12%;
+  bottom: 25.62%;
+  top: 72.11%;
+  overflow: visible;
+}
+.icon-28 {
+  width: 2.66%;
+  height: 0.76%;
+  position: absolute;
+  right: 32.14%;
+  left: 65.2%;
+  bottom: 26.38%;
+  top: 72.86%;
+  overflow: visible;
+}
+.logo-design {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 700;
+  position: absolute;
+  right: 29.85%;
+  left: 62.93%;
+  width: 7.22%;
+  bottom: 25.05%;
+  top: 74.57%;
+  height: 0.38%;
+}
+.beginner {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 14.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 31.45%;
+  left: 64.52%;
+  width: 4.03%;
+  bottom: 24.66%;
+  top: 75.02%;
+  height: 0.32%;
+}
+.group12 {
+  position: absolute;
+  inset: 0;
+}
+.design-style-banner {
+  width: 1497.59px;
+  height: 91.52px;
+  position: static;
+}
+.vector99 {
+  width: 104%;
+  height: 1.64%;
+  position: absolute;
+  right: -1.93%;
+  left: -2.07%;
+  bottom: 19.73%;
+  top: 78.64%;
+  overflow: visible;
+}
+.minimal {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 38.400001525878906px;
+  font-weight: 400;
+  position: absolute;
+  right: 87.3%;
+  left: 1.31%;
+  width: 11.39%;
+  bottom: 19.96%;
+  top: 79.02%;
+  height: 1.02%;
+  transform-origin: 0 0;
+  transform: rotate(-1.6deg) scale(1, 1);
+}
+.icon-29 {
+  width: 1.67%;
+  height: 0.43%;
+  position: absolute;
+  right: 83.72%;
+  left: 14.61%;
+  bottom: 20.45%;
+  top: 79.12%;
+  overflow: visible;
+}
+.dark-premium {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 38.400001525878906px;
+  font-weight: 400;
+  position: absolute;
+  right: 57.77%;
+  left: 18.2%;
+  width: 24.03%;
+  bottom: 20.09%;
+  top: 78.9%;
+  height: 1.02%;
+  transform-origin: 0 0;
+  transform: rotate(-1.6deg) scale(1, 1);
+}
+.icon-30 {
+  width: 1.67%;
+  height: 0.43%;
+  position: absolute;
+  right: 54.17%;
+  left: 44.17%;
+  bottom: 20.66%;
+  top: 78.91%;
+  overflow: visible;
+}
+.modern {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 38.400001525878906px;
+  font-weight: 400;
+  position: absolute;
+  right: 41.48%;
+  left: 47.75%;
+  width: 10.76%;
+  bottom: 20.3%;
+  top: 78.68%;
+  height: 1.02%;
+  transform-origin: 0 0;
+  transform: rotate(-1.6deg) scale(1, 1);
+}
+.icon-31 {
+  width: 1.67%;
+  height: 0.43%;
+  position: absolute;
+  right: 37.9%;
+  left: 60.43%;
+  bottom: 20.78%;
+  top: 78.79%;
+  overflow: visible;
+}
+.bold {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 38.400001525878906px;
+  font-weight: 400;
+  position: absolute;
+  right: 29.32%;
+  left: 64.02%;
+  width: 6.67%;
+  bottom: 20.41%;
+  top: 78.57%;
+  height: 1.02%;
+  transform-origin: 0 0;
+  transform: rotate(-1.6deg) scale(1, 1);
+}
+.icon-32 {
+  width: 1.67%;
+  height: 0.43%;
+  position: absolute;
+  right: 25.74%;
+  left: 72.59%;
+  bottom: 20.87%;
+  top: 78.7%;
+  overflow: visible;
+}
+.trend-focused {
+  color: #17161c;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 38.400001525878906px;
+  font-weight: 400;
+  position: absolute;
+  right: 2.23%;
+  left: 76.18%;
+  width: 21.6%;
+  bottom: 20.5%;
+  top: 78.48%;
+  height: 1.02%;
+  transform-origin: 0 0;
+  transform: rotate(-1.6deg) scale(1, 1);
+}
+.icon-33 {
+  width: 1.67%;
+  height: 0.43%;
+  position: absolute;
+  right: -1.4%;
+  left: 99.74%;
+  bottom: 21.06%;
+  top: 78.51%;
+  overflow: visible;
+}
+.why-work-with-me {
+  position: absolute;
+  inset: 0;
+}
+.vector100 {
+  width: 37.06%;
+  height: 7.65%;
+  position: absolute;
+  right: 54.61%;
+  left: 8.33%;
+  bottom: 10.59%;
+  top: 81.76%;
+  overflow: visible;
+}
+.group13 {
+  width: 171px;
+  height: 194.38px;
+  position: static;
+}
+.modern2 {
+  color: #17161c;
+  text-align: left;
+  font-family: "NothingYouCouldDo-Regular", sans-serif;
+  font-size: 44.79999923706055px;
+  font-weight: 400;
+  position: absolute;
+  right: 79.67%;
+  left: 9.7%;
+  width: 10.63%;
+  bottom: 14.95%;
+  top: 83.98%;
+  height: 1.07%;
+  transform-origin: 0 0;
+  transform: rotate(-5deg) scale(1, 1);
+}
+.creative {
+  color: #17161c;
+  text-align: left;
+  font-family: "NothingYouCouldDo-Regular", sans-serif;
+  font-size: 44.79999923706055px;
+  font-weight: 400;
+  position: absolute;
+  right: 78.02%;
+  left: 10.11%;
+  width: 11.88%;
+  bottom: 13.75%;
+  top: 85.17%;
+  height: 1.07%;
+  transform-origin: 0 0;
+  transform: rotate(-5deg) scale(1, 1);
+}
+.reliable {
+  color: #17161c;
+  text-align: left;
+  font-family: "NothingYouCouldDo-Regular", sans-serif;
+  font-size: 44.79999923706055px;
+  font-weight: 400;
+  position: absolute;
+  right: 78.17%;
+  left: 10.51%;
+  width: 11.32%;
+  bottom: 12.56%;
+  top: 86.37%;
+  height: 1.07%;
+  transform-origin: 0 0;
+  transform: rotate(-5deg) scale(1, 1);
+}
+.glass-list {
+  width: 640.38px;
+  height: 428.13px;
+  position: static;
+}
+.vector101 {
+  width: 44.47%;
+  height: 7.65%;
+  position: absolute;
+  right: 8.33%;
+  left: 47.2%;
+  bottom: 10.59%;
+  top: 81.76%;
+  overflow: visible;
+}
+.vector102 {
+  width: 44.4%;
+  height: 7.64%;
+  position: absolute;
+  right: 8.37%;
+  left: 47.23%;
+  bottom: 10.6%;
+  top: 81.77%;
+  overflow: visible;
+}
+.why-work-with-me2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  position: absolute;
+  right: 19.47%;
+  left: 50.18%;
+  width: 30.35%;
+  bottom: 16.54%;
+  top: 82.42%;
+  height: 1.04%;
+}
+.vector103 {
+  width: 38.5%;
+  height: 0%;
+  position: absolute;
+  right: 11.32%;
+  left: 50.18%;
+  bottom: 16.2%;
+  top: 83.8%;
+  overflow: visible;
+}
+.icon-34 {
+  width: 1.07%;
+  height: 0.24%;
+  position: absolute;
+  right: 48.52%;
+  left: 50.41%;
+  bottom: 15.6%;
+  top: 84.17%;
+  overflow: visible;
+}
+.modern-and-creative-design-approach {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 26.69%;
+  left: 52.68%;
+  width: 20.63%;
+  bottom: 15.52%;
+  top: 84.09%;
+  height: 0.39%;
+}
+.vector104 {
+  width: 38.5%;
+  height: 0%;
+  position: absolute;
+  right: 11.32%;
+  left: 50.18%;
+  bottom: 15.23%;
+  top: 84.77%;
+  overflow: visible;
+}
+.icon-35 {
+  width: 1.07%;
+  height: 0.24%;
+  position: absolute;
+  right: 48.52%;
+  left: 50.41%;
+  bottom: 14.63%;
+  top: 85.14%;
+  overflow: visible;
+}
+.fast-learner-with-strong-attention-to-detail {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 24.54%;
+  left: 52.68%;
+  width: 22.78%;
+  bottom: 14.55%;
+  top: 85.06%;
+  height: 0.39%;
+}
+.vector105 {
+  width: 38.5%;
+  height: 0%;
+  position: absolute;
+  right: 11.32%;
+  left: 50.18%;
+  bottom: 14.26%;
+  top: 85.74%;
+  overflow: visible;
+}
+.icon-36 {
+  width: 1.07%;
+  height: 0.24%;
+  position: absolute;
+  right: 48.52%;
+  left: 50.41%;
+  bottom: 13.66%;
+  top: 86.11%;
+  overflow: visible;
+}
+.professional-communication {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 32.04%;
+  left: 52.68%;
+  width: 15.28%;
+  bottom: 13.58%;
+  top: 86.03%;
+  height: 0.39%;
+}
+.vector106 {
+  width: 38.5%;
+  height: 0%;
+  position: absolute;
+  right: 11.32%;
+  left: 50.18%;
+  bottom: 13.29%;
+  top: 86.71%;
+  overflow: visible;
+}
+.icon-37 {
+  width: 1.07%;
+  height: 0.24%;
+  position: absolute;
+  right: 48.52%;
+  left: 50.41%;
+  bottom: 12.69%;
+  top: 87.08%;
+  overflow: visible;
+}
+.reliable-delivery {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 38.5%;
+  left: 52.68%;
+  width: 8.82%;
+  bottom: 12.61%;
+  top: 87%;
+  height: 0.39%;
+}
+.vector107 {
+  width: 38.5%;
+  height: 0%;
+  position: absolute;
+  right: 11.32%;
+  left: 50.18%;
+  bottom: 12.32%;
+  top: 87.68%;
+  overflow: visible;
+}
+.icon-38 {
+  width: 1.07%;
+  height: 0.24%;
+  position: absolute;
+  right: 48.52%;
+  left: 50.41%;
+  bottom: 11.72%;
+  top: 88.05%;
+  overflow: visible;
+}
+.passionate-about-creating-high-quality-visuals {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 22.53%;
+  left: 52.68%;
+  width: 24.79%;
+  bottom: 11.64%;
+  top: 87.97%;
+  height: 0.39%;
+}
+.contact {
+  position: absolute;
+  inset: 0;
+}
+.let-s-work {
+  color: #fffbea;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 105.5999984741211px;
+  font-weight: 400;
+  position: absolute;
+  right: 50%;
+  left: 8.33%;
+  width: 41.67%;
+  bottom: 5.86%;
+  top: 91.31%;
+  height: 2.82%;
+}
+.together {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 105.5999984741211px;
+  font-weight: 400;
+  position: absolute;
+  right: 52.66%;
+  left: 9.21%;
+  width: 38.13%;
+  bottom: 3.82%;
+  top: 93.35%;
+  height: 2.82%;
+}
+.icon-39 {
+  width: 41.15%;
+  height: 2.07%;
+  position: absolute;
+  right: 51.08%;
+  left: 7.78%;
+  bottom: 4.46%;
+  top: 93.47%;
+  overflow: visible;
+}
+.group14 {
+  width: 503px;
+  height: 51.52px;
+  position: static;
+}
+.i-m-always-excited-to-collaborate-on-creative-projects-and-help {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 18.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 56.74%;
+  left: 8.33%;
+  width: 34.93%;
+  bottom: 3.6%;
+  top: 95.98%;
+  height: 0.41%;
+}
+.bring-ideas-to-life-through-design {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 18.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 72.85%;
+  left: 8.33%;
+  width: 18.82%;
+  bottom: 3.09%;
+  top: 96.49%;
+  height: 0.41%;
+}
+.group15 {
+  width: 440px;
+  height: 286.19px;
+  position: static;
+}
+.glass-contact-card {
+  width: 440px;
+  height: 286.19px;
+  position: static;
+}
+.vector108 {
+  width: 30.56%;
+  height: 5.12%;
+  position: absolute;
+  right: 7.98%;
+  left: 61.47%;
+  bottom: 3.38%;
+  top: 91.5%;
+  overflow: visible;
+}
+.vector109 {
+  width: 30.49%;
+  height: 5.1%;
+  position: absolute;
+  right: 8.01%;
+  left: 61.5%;
+  bottom: 3.39%;
+  top: 91.51%;
+  overflow: visible;
+}
+.vector110 {
+  width: 26.53%;
+  height: 0%;
+  position: absolute;
+  right: 10.19%;
+  left: 63.28%;
+  bottom: 7%;
+  top: 93%;
+  overflow: visible;
+}
+.contact-me2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "BricolageGrotesque-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  right: 27.29%;
+  left: 63.4%;
+  width: 9.31%;
+  bottom: 7.41%;
+  top: 92.07%;
+  height: 0.52%;
+  transform-origin: 0 0;
+  transform: rotate(2deg) scale(1, 1);
+}
+.icon-40 {
+  width: 1.26%;
+  height: 0.28%;
+  position: absolute;
+  right: 10.37%;
+  left: 88.36%;
+  bottom: 7.27%;
+  top: 92.45%;
+  overflow: visible;
+}
+.vector111 {
+  width: 2.78%;
+  height: 0.72%;
+  position: absolute;
+  right: 33.99%;
+  left: 63.23%;
+  bottom: 5.96%;
+  top: 93.33%;
+  overflow: visible;
+}
+.vector112 {
+  width: 2.71%;
+  height: 0.7%;
+  position: absolute;
+  right: 34.02%;
+  left: 63.27%;
+  bottom: 5.97%;
+  top: 93.34%;
+  overflow: visible;
+}
+.icon-41 {
+  width: 1.04%;
+  height: 0.21%;
+  position: absolute;
+  right: 34.89%;
+  left: 64.07%;
+  bottom: 6.2%;
+  top: 93.59%;
+  overflow: visible;
+}
+.nathalan-748-gmail-com {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  position: absolute;
+  right: 20.19%;
+  left: 66.82%;
+  width: 12.99%;
+  bottom: 6.11%;
+  top: 93.52%;
+  height: 0.38%;
+  transform-origin: 0 0;
+  transform: rotate(2deg) scale(1, 1);
+}
+.vector113 {
+  width: 3.86%;
+  height: 0.57%;
+  position: absolute;
+  right: 10.26%;
+  left: 85.87%;
+  bottom: 5.83%;
+  top: 93.6%;
+  overflow: visible;
+}
+.vector114 {
+  width: 3.79%;
+  height: 0.55%;
+  position: absolute;
+  right: 10.3%;
+  left: 85.91%;
+  bottom: 5.84%;
+  top: 93.61%;
+  overflow: visible;
+}
+.copy {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 12.800000190734863px;
+  font-weight: 400;
+  position: absolute;
+  right: 11.16%;
+  left: 86.76%;
+  width: 2.08%;
+  bottom: 5.97%;
+  top: 93.74%;
+  height: 0.29%;
+  transform-origin: 0 0;
+  transform: rotate(2deg) scale(1, 1);
+}
+.vector115 {
+  width: 2.78%;
+  height: 0.72%;
+  position: absolute;
+  right: 34.13%;
+  left: 63.09%;
+  bottom: 4.92%;
+  top: 94.36%;
+  overflow: visible;
+}
+.vector116 {
+  width: 2.71%;
+  height: 0.7%;
+  position: absolute;
+  right: 34.16%;
+  left: 63.13%;
+  bottom: 4.93%;
+  top: 94.37%;
+  overflow: visible;
+}
+.icon-42 {
+  width: 1.04%;
+  height: 0.27%;
+  position: absolute;
+  right: 35.03%;
+  left: 63.93%;
+  bottom: 5.14%;
+  top: 94.59%;
+  overflow: visible;
+}
+._91-8848605775 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  position: absolute;
+  right: 24.78%;
+  left: 66.68%;
+  width: 8.54%;
+  bottom: 5.07%;
+  top: 94.55%;
+  height: 0.38%;
+  transform-origin: 0 0;
+  transform: rotate(2deg) scale(1, 1);
+}
+.vector117 {
+  width: 3.86%;
+  height: 0.57%;
+  position: absolute;
+  right: 10.4%;
+  left: 85.73%;
+  bottom: 4.79%;
+  top: 94.64%;
+  overflow: visible;
+}
+.vector118 {
+  width: 3.79%;
+  height: 0.55%;
+  position: absolute;
+  right: 10.44%;
+  left: 85.77%;
+  bottom: 4.8%;
+  top: 94.65%;
+  overflow: visible;
+}
+.copy2 {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 12.800000190734863px;
+  font-weight: 400;
+  position: absolute;
+  right: 11.3%;
+  left: 86.62%;
+  width: 2.08%;
+  bottom: 4.94%;
+  top: 94.78%;
+  height: 0.29%;
+  transform-origin: 0 0;
+  transform: rotate(2deg) scale(1, 1);
+}
+.vector119 {
+  width: 2.78%;
+  height: 0.72%;
+  position: absolute;
+  right: 34.27%;
+  left: 62.95%;
+  bottom: 3.89%;
+  top: 95.4%;
+  overflow: visible;
+}
+.vector120 {
+  width: 2.71%;
+  height: 0.7%;
+  position: absolute;
+  right: 34.3%;
+  left: 62.99%;
+  bottom: 3.89%;
+  top: 95.41%;
+  overflow: visible;
+}
+.icon-43 {
+  width: 0.81%;
+  height: 0.3%;
+  position: absolute;
+  right: 35.28%;
+  left: 63.91%;
+  bottom: 4.09%;
+  top: 95.62%;
+  overflow: visible;
+}
+.kozhikode-kerala-india {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  position: absolute;
+  right: 20.89%;
+  left: 66.54%;
+  width: 12.57%;
+  bottom: 4.04%;
+  top: 95.59%;
+  height: 0.38%;
+  transform-origin: 0 0;
+  transform: rotate(2deg) scale(1, 1);
+}
+.footer {
+  width: 1218.19px;
+  height: 46.3px;
+  position: static;
+}
+.vector121 {
+  width: 83.33%;
+  height: 0%;
+  position: absolute;
+  right: 8.33%;
+  left: 8.33%;
+  bottom: 1.59%;
+  top: 98.41%;
+  overflow: visible;
+}
+._2027-alan-nath-p {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 83.61%;
+  left: 7.15%;
+  width: 9.24%;
+  bottom: 0.76%;
+  top: 98.9%;
+  height: 0.34%;
+}
+.graphic-designer-visual-creator-student-freelancer {
+  color: #bdbccb;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 15.199999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 8.25%;
+  left: 66.89%;
+  width: 24.86%;
+  bottom: 0.78%;
+  top: 98.88%;
+  height: 0.34%;
+}
+.glass-navigation {
+  position: absolute;
+  inset: 0;
+}
+.vector122 {
+  width: 100%;
+  height: 1.23%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 98.77%;
+  top: 0%;
+  overflow: visible;
+}
+.vector123 {
+  width: 100%;
+  height: 0%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 98.78%;
+  top: 1.22%;
+  overflow: visible;
+}
+.alan2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 25.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 86.81%;
+  left: 8.33%;
+  width: 4.86%;
+  bottom: 98.99%;
+  top: 0.33%;
+  height: 0.68%;
+}
+.div {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "EricaOne-Regular", sans-serif;
+  font-size: 25.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 85.97%;
+  left: 13.19%;
+  width: 0.83%;
+  bottom: 98.99%;
+  top: 0.33%;
+  height: 0.68%;
+}
+.vector124 {
+  width: 2.96%;
+  height: 0%;
+  position: absolute;
+  right: 32.83%;
+  left: 64.22%;
+  bottom: 99.1%;
+  top: 0.9%;
+  overflow: visible;
+}
+.home {
+  color: #d6ff32;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  right: 32.8%;
+  left: 64.22%;
+  width: 2.99%;
+  bottom: 99.25%;
+  top: 0.39%;
+  height: 0.36%;
+}
+.about2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  right: 27.41%;
+  left: 69.54%;
+  width: 3.06%;
+  bottom: 99.25%;
+  top: 0.39%;
+  height: 0.36%;
+}
+.projects3 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  right: 21.04%;
+  left: 74.93%;
+  width: 4.03%;
+  bottom: 99.25%;
+  top: 0.39%;
+  height: 0.36%;
+}
+.services2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  right: 14.62%;
+  left: 81.28%;
+  width: 4.1%;
+  bottom: 99.25%;
+  top: 0.39%;
+  height: 0.36%;
+}
+.contact2 {
+  color: #fffbea;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: absolute;
+  right: 8.27%;
+  left: 87.7%;
+  width: 4.03%;
+  bottom: 99.25%;
+  top: 0.39%;
+  height: 0.36%;
+}
+.vector125 {
+  width: 25.92%;
+  height: 8.85%;
+  position: absolute;
+  right: 74.08%;
+  left: 0.01%;
+  bottom: 83.18%;
+  top: 7.97%;
+  transform: translate(-0.07px, 6.15px);
+  overflow: visible;
+}
+._11-1 {
+  border-radius: 10px;
+  width: 364px;
+  height: 452px;
+  position: absolute;
+  left: 604px;
+  top: 1799px;
+  object-fit: cover;
+  aspect-ratio: 364/452;
+}
+.more-of-my-project {
+  color: #ffffff;
+  text-align: left;
+  font-family: "TheBoldFont-FreeVersion", sans-serif;
+  font-size: 70px;
+  font-weight: 400;
+  position: absolute;
+  left: 1014px;
+  top: 2251px;
+  width: 434px;
+  height: 247px;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, 1);
+}
+.ellipse-1 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 146px;
+  height: 146px;
+  position: absolute;
+  left: 1070px;
+  top: 1793px;
+}
+.arrow-1 {
+  width: 102px;
+  height: 0px;
+  position: absolute;
+  left: 1091px;
+  top: 1866px;
+  overflow: visible;
+}
+.created-a-doodle-comic-style-poster-using-advanced-photo-manipulation-techniques-dramatic-lighting-and-premium-color-grading {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Outfit-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 163px;
+  top: 1943px;
+  width: 397px;
+  height: 167px;
+}
+._22-1 {
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #8e8e8e;
+  border-width: 1px;
+  width: 273px;
+  height: 322px;
+  position: absolute;
+  left: 1044px;
+  top: 2367px;
+  object-fit: cover;
+  aspect-ratio: 273/322;
+}
+._44-1 {
+  border-radius: 11px;
+  width: 257px;
+  height: 355px;
+  position: absolute;
+  left: 438px;
+  top: 2372px;
+  object-fit: cover;
+  aspect-ratio: 257/355;
+}
+._55-1 {
+  border-radius: 12px;
+  width: 260px;
+  height: 395px;
+  position: absolute;
+  left: 132px;
+  top: 2372px;
+  object-fit: cover;
+  aspect-ratio: 260/395;
+}
+.adobe-photoshop-cc-2026-icon-svg-1 {
+  border-radius: 19px;
+  width: 76px;
+  height: 76px;
+  position: absolute;
+  left: 235px;
+  top: 3165px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.adobe-illustrator-cc-icon-svg-1 {
+  border-radius: 19px;
+  width: 76px;
+  height: 76px;
+  position: absolute;
+  left: 456px;
+  top: 3165px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.vecteezy-figma-logo-icon-figma-app-editable-transparent-background-65386871-1 {
+  border-radius: 219px;
+  width: 126px;
+  height: 126px;
+  position: absolute;
+  left: 658px;
+  top: 3137px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.adobe-lightroom-logo-photo-editing-1 {
+  width: 113px;
+  height: 113px;
+  position: absolute;
+  left: 886px;
+  top: 3143px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.download-36-1 {
+  width: 107px;
+  height: 107px;
+  position: absolute;
+  left: 1114px;
+  top: 3146px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.me-3 {
+  width: 374px;
+  height: 558px;
+  position: absolute;
+  left: 327px;
+  top: 4445px;
+  object-fit: cover;
+  aspect-ratio: 374/558;
+}
+._404-bug-game-poster-1 {
+  border-radius: 20px;
+  width: 259px;
+  height: 324px;
+  position: absolute;
+  left: 744px;
+  top: 2372px;
+  object-fit: cover;
+  aspect-ratio: 259/324;
+}

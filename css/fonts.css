@@ -1,0 +1,13 @@
+/* Fonts used by the design. Weight range 100-900 stops the browser from faking bold. */
+@font-face{font-family:"BricolageGrotesque-Bold";src:url("../fonts/BricolageGrotesque-Bold.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"BricolageGrotesque-Regular";src:url("../fonts/BricolageGrotesque-Regular.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Outfit-Regular";src:url("../fonts/Outfit-Regular.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Outfit-Bold";src:url("../fonts/Outfit-Bold.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"EricaOne-Regular";src:url("../fonts/EricaOne-Regular.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"NothingYouCouldDo-Regular";src:url("../fonts/NothingYouCouldDo-Regular.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+/* Stand-ins until the original font files are added: swap the file name in src to use your own
+   (TheBoldFont-FreeVersion, FigmaHand-Bold and Myfont-Regular are not bundled). */
+@font-face{font-family:"TheBoldFont-FreeVersion";src:url("../fonts/Outfit-Bold.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"FigmaHand-Bold";src:url("../fonts/NothingYouCouldDo-Regular.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Myfont-Regular";src:url("../fonts/NothingYouCouldDo-Regular.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter-Regular";src:url("../fonts/Inter-Regular.woff") format("woff");font-weight:100 900;font-style:normal;font-display:swap}
